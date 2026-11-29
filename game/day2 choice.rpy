@@ -120,7 +120,7 @@ label brat_day2:
     "Jestyn respondió de la misma manera que siempre lo hacía, con una risa burlona." 
 
     jes "Su Majestad se sonroja muy fácilmente. Eres absolutamente adorable~"
-    jes "Dios mío... Qué pequeño y frágil [title]. ¿Eres realmente el soberano de este reino... o simplemente una mota de polvo? ¡Una pequeña bocanada y listo! ¡Jajaja!"
+    jes "Dios mío... Qué [title] tan frágil y vulnerable. ¿Eres realmente quien gobierna este reino... o simplemente una mota de polvo? ¡Una pequeña bocanada y listo! ¡Jajaja!"
     
     "Le respondí con una sonrisa forzada. No tenía energías para seguirle el juego."
     "Esta marioneta realmente tenía un talento notable para ponerme de los nervios. Constantemente."
@@ -304,7 +304,7 @@ label maidy_convo2:
     show maidy pout
     maidy "Pero Maidelyn nunca lo permitiría. Ella sigue diciendo que no sería apropiado."
     maidy "Y sí... sé que tiene razón, pero aún así..."
-    maidy "¡¿Cómo puede nuestro gobernante andar con ropa así cuando eres el [title] de este reino?! ¡¡Ufhh!!"
+    maidy "¡¿Cómo puede [title_poss] [title] andar con ropa así cuando eres [title_article] [title] de este reino?! ¡¡Ufhh!!"
     maidy "Pero… ¡ah, claro! Yo no te obligaría."
     
     "Maidy infló sus mejillas en un puchero."
@@ -356,8 +356,8 @@ label maidy_convo2:
 
     stop music fadeout 3.0
     show maidy nosmile with dissolve
-    "Me sentí confundido cuando Maidy de repente se detuvo a mitad de la frase."
-    "Su expresión alegre desapareció, reemplazada por una triste. El repentino cambio en su humor sólo me dejó aún más confundido."
+    "Me invadió la confusión cuando Maidy se detuvo de repente a mitad de la frase."
+    "Su expresión alegre desapareció, reemplazada por una triste. El repentino cambio en su humor sólo aumentó mi confusión."
     
     mc "¿Qué pasa, Maidy?"
     show maidy happy with dissolve
@@ -452,7 +452,7 @@ label maidelyn_day2:
     
     "Maidelyn dejó de quitar el polvo del área a su alrededor. Su mirada se dirigió hacia mí, completamente concentrada."
     "Por alguna razón, la atmósfera a nuestro alrededor de repente se sintió un poco más tensa... más seria."
-    "Y de alguna manera, eso me puso un poco nervioso."
+    "Y de alguna manera, eso me puso un poco de los nervios."
     
     maidelyn "¿Beberás el té que te sirvo cuando Su Majestad asista a mi fiesta de té más tarde?"
     mc "¿Eh?"
@@ -615,7 +615,7 @@ label maidra_day2:
     "A mi lado, Jestyn claramente estaba luchando por mantener la cara seria."
     
     show maidra smug with dissolve
-    maidra "¡Jajaja! Su Majestad, en realidad eres bastante divertido."
+    maidra "¡Jajaja! Su Majestad, en realidad me diviertes bastante."
     maidra "Je, sólo estaba bromeando contigo."
     maidra "Pero después de esa reacción, ahora quiero seguir metiéndome contigo."
     maidra "Desafiar a un títere que mide el doble de tu tamaño requiere agallas."
@@ -643,7 +643,7 @@ label maidra_day2:
     mc "Lo siento, ¿qué?"
     
     hide maidra smug with dissolve
-    "Miré a Maidra confundido."
+    "Miré a Maidra sin entender nada."
     "Por un momento pensé que debía haberla escuchado mal."
     "Pero a juzgar por la sonrisa todavía plasmada en su rostro, definitivamente no lo había hecho."
     
@@ -826,7 +826,7 @@ label crownus_room3:
     who "{color=#FFC04C}Puedes mirar dentro de esa habitación.{/color}"
     who "{color=#FFC04C}Continúa...{/color}"
     who "{color=#FFC04C}Da un paso adelante...{/color}"
-    who "{color=#FFC04C}Now...{/color}"
+    who "{color=#FFC04C}Ahora...{/color}"
     who "{color=#FFC04C}Abrelo...{/color}"
     jes "dije..."
 
@@ -924,7 +924,7 @@ label wizzyroom_day2:
     "Muy convincente."
 
     hide jes happy2 with dissolve
-    "Una vez que Jestyn se aseguró de que estaba listo, llamó a la puerta de Wizzy."
+    "Una vez que Jestyn se aseguró de que me había preparado, llamó a la puerta de Wizzy."
     ".... No pasó nada durante unos segundos."
     "Entonces, escuché pasos acercándose desde el otro lado de la puerta."
     "Se acercaron..."
@@ -1001,14 +1001,14 @@ label wizzyroom_day2:
 
     show jes normal2 with dissolve
     jes "Este es [player_name]."
-    jes "Nuestro nuevo [title]. Del que te hablé esta mañana."
+    jes "Es [title_poss] [title_new] [title]. Del que te hablé esta mañana."
     
     "A pesar de que los ojos de Wizzy estaban ocultos debajo de la tela que los cubría, aún podía leer la sorpresa en su rostro por la forma en que abrió la boca."
     "Claramente no esperaba esto."
 
     show wiz nervous with dissolve
     wiz ".... E-Espera..."
-    wiz "Eres... ¿nuestro nuevo [title]?"
+    wiz "Eres... ¿[title_poss] [title_new] [title]?"
     wiz "Uh-oh..."
     wiz "No esperaba conocerte tan pronto."
     wiz "Yo..."
@@ -1140,14 +1140,14 @@ label wizzyroom_day2:
     wiz "E-espera... ¡tienes razón! ¡Mis disculpas, Su Majestad! ¡Te buscaré una silla acolchada adecuada ahora mismo!"
     mc "N-Realmente no tienes que ir tan lejos, Wizzy..."
     
-    "Quiero decir... estoy acostumbrado a sentarme en las viejas sillas de madera de mi apartamento..."
+    "Quiero decir... suelo sentarme en las viejas sillas de madera de mi apartamento..."
 
     mc "Puedes tratarme como-"
     
     "Antes de que pudiera terminar mi frase, Jestyn me interrumpió."
 
     show jes normal2 with dissolve
-    jes "Tut, tut, tut~ Eso simplemente no vale, Su Majestad. Eres nuestro [title]. Nada menos que el mejor trato será suficiente para ti."
+    jes "Tut, tut, tut~ Eso simplemente no vale, Su Majestad. Eres [title_poss] [title]. Nada menos que el mejor trato será suficiente para ti."
     wiz "¡Exactamente! ¡De hecho, esta vez estoy de acuerdo con Jestyn!"
 
     show jes unimpress2 with dissolve
@@ -1170,7 +1170,7 @@ label wizzyroom_day2:
 
     show wiz nervous with dissolve
     "Cuando se giró para mirarme, sacudió sutilmente la cabeza, con cuidado de que Jestyn no notara que no estaba de acuerdo con la idea."
-    "Sinceramente, no me importaba sentarme en una silla dura. De todos modos, estaba más que acostumbrado a ello."
+    "Sinceramente, no me importaba sentarme en una silla dura. De todos modos, no me resultaba nada ajeno."
     "Pero... ¿sentado sobre alguien? Quiero decir, ¿en una marioneta? Definitivamente fue la primera vez para mí."
     "Me encontré preguntándome qué opción sería la mejor."
 
@@ -1185,13 +1185,13 @@ label wizzyroom_day2:
 
 label sit_on_jestyn:
     "No podía creer que estaba a punto de decir esto."
-    "Pero... estaba cansado de sentarme en sillas duras. Y sentarme en Jestyn... bueno, supuse que sería una experiencia nueva."
+    "Pero... ya me hartaba de sentarme en sillas duras. Y sentarme en Jestyn... bueno, supuse que sería una experiencia nueva."
     
     mc "...Muy bien, Jestyn. Sé mi silla."
     
     show wiz panic with dissolve
     show jes freak with dissolve
-    "En el momento en que las palabras salieron de mi boca, Wizzy me miró con total incredulidad. Honestamente... apenas podía creer que yo mismo hubiera dicho eso."
+    "En el momento en que las palabras salieron de mi boca, Wizzy me miró con total incredulidad. Honestamente... apenas podía creer que hubiera dicho eso."
     "Jestyn, por otro lado, parecía absolutamente encantado. Su sonrisa se hizo aún más amplia y un sonrojo se deslizó por sus mejillas."
     
     hide wiz panic with dissolve
@@ -1452,7 +1452,7 @@ label wizzy_convo2:
         hide jescg chair with dissolve
         show wiz talk with dissolve
         wiz "Jeje... Sí, así es Jestyn."
-        wiz "De hecho, ayer te estaba poniendo a prueba. Para ver si eras digno de convertirte en nuestro [title]."
+        wiz "De hecho, ayer te estaba poniendo a prueba. Para ver si merecías convertirte en [title_poss] [title]."
         wiz "Siempre se ha hecho así. Se podría decir que es... una especie de ritual."
         
         show wiz normal2 with dissolve
@@ -1491,7 +1491,7 @@ label wizzy_convo2:
         show wiz talk at center
         with dissolve
         wiz "Jeje... Sí, así es Jestyn."
-        wiz "De hecho, ayer te estaba poniendo a prueba. Para ver si eras digno de convertirte en nuestro [title]."
+        wiz "De hecho, ayer te estaba poniendo a prueba. Para ver si merecías convertirte en [title_poss] [title]."
         wiz "Siempre se ha hecho así. Se podría decir que es... una especie de ritual."
         
         show wiz normal2 with dissolve
@@ -1635,7 +1635,7 @@ label wizzy_convo2:
     voice "WIZZY02_DAY2.ogg"
     wiz "Sin embargo, ese no suele ser el caso. Había estado despierto toda la noche realizando experimentos, así que estaba completamente agotado."
     $ voice_duck_end()
-    mc "... ¿Alguien más ha venido alguna vez aquí... y ha pasado por ese ritual para convertirse en el próximo gobernante?"
+    mc "... ¿Alguien más ha venido alguna vez aquí... y ha pasado por ese ritual para convertirse en gobernante de este reino?"
     
     show wiz nosmile with dissolve
     "Wizzy se quedó en silencio por un momento. Sus dedos se entrelazaron mientras se movía nerviosamente."
@@ -2108,7 +2108,7 @@ label relationship_wizzy:
     
     mc "...Wizzy?"
     wiz "...Acabo de recordar algo."
-    wiz "Ahora que es nuestro [title], Su Majestad... creo que debería tener cuidado con Knighter."
+    wiz "Ahora que es [title_poss] [title], Su Majestad... creo que debería tener cuidado con Knighter."
     mc "¿Eh? ¿Por qué?"
     wiz "Es realmente una persona amable, pero... Cro-"
     
@@ -2350,7 +2350,7 @@ label knighterroom_day2:
     jes "Antes de entrar, Su Majestad, hay algo que debe saber sobre nuestro querido caballero."
     jes "No es el títere con el que es más fácil llevarse bien. Es bastante impulsivo... especialmente con extraños."
     show jes nosmile2 with dissolve
-    jes "Y no ha aceptado exactamente a Su Majestad como el nuevo [title] del Kingdom of Marionettes."
+    jes "Y no ha aceptado exactamente a Su Majestad como [title_article] [title_new] [title] del Kingdom of Marionettes."
     
     "Tragué fuerte… Esto iba a ser difícil."
     
@@ -2384,7 +2384,7 @@ label knighterroom_day2:
     
     kni "¿Qué quieres?"
     show jes normal2 with dissolve
-    jes "Knighter, mi amado caballero. Hoy te he traído al invitado más importante de todo el reino."
+    jes "Knighter, mi amado caballero. Hoy te he traído a la persona más importante de todo el reino."
     jes "[poss] Majestad desea tener una conversación con usted."
     
     "El silencio llena el pasillo por unos momentos."
@@ -2408,7 +2408,7 @@ label knighterroom_day2:
     kni "Dime algo así otra vez... y te atravesaré el corazón con mi espada."
     kni "Lo digo en serio."
     
-    "Me quedé paralizado en el acto."
+    "Me quedé de piedra en el acto."
     show jes happy with dissolve
     "Mientras tanto, a mi lado, Jestyn luchaba por contener la risa. Ese idiota."
     "¿Entonces esto fue lo que obtuve por intentar ser valiente?"
@@ -2448,7 +2448,7 @@ label knighterroom_day2:
     jes "Ahorawww, deja que este humilde bufón los presente a ambos."
     show kni normal2 with dissolve
     jes "Su Majestad, este es nuestro valiente y fuerte caballero, Sir Knighter."
-    jes "Knighter cariño, este es nuestro amado, asombroso, lindo, adorable, hermoso, amable, gentil [title] [player_call]"
+    jes "Knighter cariño, esta es la persona más amada, asombrosa, adorable, hermosa, amable y gentil de todo el reino: [player_call], [title] de este reino."
     jes "Ahora bien... tengamos una agradable charla. [poss] Majestad vino hasta aquí para hablar contigo."
     kni "....."
     kni "¿Sobre qué?"
@@ -2461,7 +2461,7 @@ label knighterroom_day2:
     stop music fadeout 3.0
     show kni normal2 with dissolve
     voice "KNIGHTER01_DAY2.ogg"
-    kni "Intruso. Deja de fingir que eres el gobernante de este reino."
+    kni "Intruso. Deja de fingir que gobiernas este reino."
     voice "KNIGHTER02_DAY2.ogg"
     kni "No perteneces aquí."
     voice "KNIGHTER03_DAY2.ogg"
@@ -2566,7 +2566,7 @@ label knighterroom_day2:
     
     mc "Ehe- Quiero decir... es un placer conocerte, Knighter. Soy [player_call]..."
     jes "[player_call] ¿quién, Su Majestad~?"
-    mc "...[player_call], el nuevo [title] del Kingdom of Marionettes..."
+    mc "...[player_call], [title_article] [title_new] [title] del Kingdom of Marionettes..."
 
     hide jestynkni3 with dissolve
     "Jestyn asintió con satisfacción antes de finalmente soltar el brazo de Knighter."
@@ -2723,7 +2723,7 @@ label knighter_convo2:
     jes "¿Y bien?"
     kni "......."
     show kni annoy with dissolve
-    kni "Tsk... Bien. Hablaré con este humano."
+    kni "Tsk... Bien. Hablaré con esta persona."
     show kni convo normaldown with dissolve
     stop music fadeout 3.0
     kni "Entonces... ¿de qué querías hablar?"
@@ -2790,7 +2790,7 @@ label freetime_knighter:
     "Ver lo limpia y ordenada que estaba su habitación me recordó a mi propio apartamento."
     "......"
     "A diferencia de la habitación de Knighter, mi apartamento estaba... bastante desordenado."
-    "En realidad, \"bastante desordenado\" podría ser quedarse corto. ¿Cuándo fue la última vez que lo limpié...? Ahora estaba un poco avergonzado."
+    "En realidad, \"bastante desordenado\" podría ser quedarse corto. ¿Cuándo fue la última vez que lo limpié...? Ahora sentía un poco de vergüenza."
     
     mc "Mmm... Te gusta mantener las cosas limpias. Eso es asombroso."
     mc "Quiero decir, la limpieza es importante."
@@ -2822,7 +2822,7 @@ label freetime_knighter:
     "Knighter se congeló y su mirada se dirigió lentamente hacia los estantes llenos de su colección."
     
     kni "...¿Se nota que son todas novelas...?"
-    mc "La mayoría de ellos, sí. Yo mismo he leído algunos de ellos."
+    mc "La mayoría de ellos, sí. Yo personalmente he leído algunos de ellos."
     mc "Y sé que todas son novelas románticas... incluida la que estás leyendo ahora mismo."
     
     camera at camera_shake
@@ -2906,7 +2906,7 @@ label compliment_knighter:
     "A juzgar por cómo ha estado actuando, parece del tipo al que no le importa nada."
     "Es muy probable que no reaccione incluso si lo felicito."
     "Aún así... no estaría de más intentarlo. Nunca lo sabré a menos que lo intente, ¿verdad...?"
-    "Respiré profundamente, tratando de calmar mis nervios. En realidad estaba bastante ansioso."
+    "Respiré profundamente, tratando de calmar mis nervios. En realidad sentía bastantes nervios."
     
     mc "Sabes... Creo que eres muy guapo."
     stop music
@@ -3039,7 +3039,7 @@ label compliment_knighter:
     stop music
     jeskni "¿Eh?"
 
-    "......Tal vez estaba completamente equivocado, a juzgar por sus reacciones."
+    "......Tal vez me equivocaba por completo, a juzgar por sus reacciones."
     "Sin pensarlo dos veces, Knighter empujó a Jestyn."
     play music "bgs_silly medieval.mp3" volume 1.0 fadein 3.0
     camera at camera_shake
@@ -3451,7 +3451,7 @@ label  afterconvo_knighter:
     show kni hahh2 with dissolve
     kni "No sé si te estás burlando de mí o haciéndome un cumplido. Elegiré tomarlo como un cumplido, considerando que simplemente perdí un tiempo que, en primer lugar, nunca quise perder."
     show kni annoy2
-    kni "Y recuerda esto, nunca quise hablar con ese humano. Me obligaste a hacerlo."
+    kni "Y recuerda esto, nunca quise hablar con esa persona. Me obligaste a hacerlo."
     
     show jes laugh2
     "Jestyn respondió con nada más que risas."

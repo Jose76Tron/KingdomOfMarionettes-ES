@@ -1,10 +1,9 @@
-# Estado de la traducción (v0.1)
+# Estado de la traducción (v0.6)
 
 | Fichero | Líneas | Cadenas | Estado |
 |---|---|---|---|
-| `game/character.rpy` | 204 | ~40 | ✅ Traducido y revisado a mano |
-| `game/tl/spanish/screens.rpy` | — | 35 | ✅ Revisado a mano |
-| `game/tl/spanish/common.rpy` | — | 35 | ✅ Revisado a mano |
+| `game/character.rpy` | 233 | ~40 | ✅ Traducido y revisado a mano |
+| `game/tl/spanish/screens.rpy` | — | 148 | ✅ Interfaz + textos comunes del motor |
 | `game/Animation.rpy` | 951 | 0 | ✅ Sin texto (copia directa) |
 | `game/script.rpy` | 1043 | 373 | ✅ Base MT + repaso manual de apertura |
 | `game/choice chapter 1.rpy` | 1703 | 602 | ✅ Base MT + micro-repaso |
@@ -82,14 +81,27 @@ completos (~4400 cadenas), verificando cada cambio contra el original.
   así que **Español = juego 100% en español**. English/Chinese cambian
   la interfaz pero la historia sigue en español (limitación conocida).
 
+## v0.6 — género, títulos y última línea en inglés
+
+- Narración del jugador neutralizada: se eliminaron formas masculinas y
+  femeninas fijas (`arrastrada`, `confundido`, `cansado`, `sentado`...).
+- Nuevo sistema de concordancia de títulos en `character.rpy`:
+  `title_article`, `title_indef`, `title_of`, `title_to`, `title_poss` y
+  `title_new`. Así `[title]` funciona como reina, rey o gobernante.
+- `hija mía` → `criatura mía` (Prieston) y vocativos neutros (`cariño`).
+- Corregida `Now...` en `day2 choice.rpy` → `Ahora...`.
+- Verificado con Ren'Py 8.3.4 `lint` sobre una copia del juego 2.0:
+  sin errores de sintaxis; solo avisos preexistentes del juego
+  (`jestynmuncul`, `dinnerask`, `bgs_medieval normla.mp3`).
+- `[title]` ya no deja artículos discordantes; se elimina la limitación
+  conocida de v0.1.
+
 Leyenda: ✅ listo · 🔄 generado por MT con glosario, pendiente de repaso ·
 ⏭️ no aplica.
 
-## Limitaciones conocidas de v0.1
+## Limitaciones conocidas (v0.6)
 
-- La base automática puede dejar algún artículo discordante junto a
-  `[title]` («un [title]» donde debería ser «una» si eres reina). Los casos
-  frecuentes están corregidos; si ves uno, repórtalo con captura.
-- Tono general revisado en apertura y menús; el resto mantiene glosario de
-  nombres y tags verificados por `tools/comprobar.py`.
+- El juego original tiene dos saltos rotos (`jestynmuncul`, `dinnerask`) y
+  un sonido mal escrito (`bgs_medieval normla.mp3`); son del juego, no del
+  parche, y no se modifican para no alterar la lógica original.
 - Las voces (audio inglés) no se redoblan; solo se traduce el texto.

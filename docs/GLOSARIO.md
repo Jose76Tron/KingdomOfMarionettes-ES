@@ -45,10 +45,24 @@ Si el motor de traducción automática propone "Caballero" para Knighter o
   (she/he/they). En ES se mantiene el sistema con pronombres
   ella/él/elle y títulos reina/rey/gobernante. Ver `character.rpy`.
 
+### 3.1 Títulos y concordancia
+
+`[title]` puede ser reina, rey o gobernante. Para evitar «el reina» o
+«un reina», usar siempre las variables de concordancia de `character.rpy`:
+
+- `[title_article] [title]` → la reina / el rey / el gobernante
+- `[title_indef] [title]` → una reina / un rey / un gobernante
+- `[title_of] [title]` → de la reina / del rey / del gobernante
+- `[title_to] [title]` → a la reina / al rey / al gobernante
+- `[title_poss] [title]` → nuestra reina / nuestro rey / nuestro gobernante
+- `[title_poss] [title_new] [title]` → nuestra nueva reina / nuestro nuevo rey
+
+No escribir a mano «el/un/del/al/nuestro [title]».
+
 ## 4. Formato Ren'Py: intocable
 
 - `{size=..}`, `{color=..}`, `{cps=..}`, `{b}`, `{i}`, `{/...}`, `\n`,
-  `[player_call]`, `[subj]`, `[title]`… se conservan tal cual.
+  `[player_call]`, `[subj]`, `[title]`, `[title_*]`… se conservan tal cual.
 - `voice "..."`, `play music/sound "..."` y rutas de imagen nunca se traducen.
 - `menu:` — se traduce el texto visible, nunca el `jump`/`label`.
 - Comentarios de código en inglés/indonesio se dejan como están.

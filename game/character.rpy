@@ -105,7 +105,7 @@ label ask_player_name:
 
         elif name_warning_count >= 3:
             show jes nosmile with dissolve
-            jes "Mmm... me pregunto, dulce humano."
+            jes "Mmm... me pregunto, dulce criatura."
             jes "¿Es que tus oídos no funcionan y no escuchaste lo que dije, o eres simplemente terco? Apenas hay diferencia."
             show jes bow with dissolve
             jes "Muy bien. Ya que insistes en ser tan obstinado, te daré yo mismo un nombre."
@@ -162,6 +162,12 @@ default obj = "les"   # la / lo / les
 default poss = "su"  # su / su / su
 default refl = "sí misme"  # sí misma / sí mismo / sí misme
 default title = "gobernante"
+default title_article = "el"
+default title_indef = "un"
+default title_of = "del"
+default title_to = "al"
+default title_poss = "nuestro"
+default title_new = "nuevo"
 default gend = "peque"
 
 label pronoun:
@@ -172,6 +178,12 @@ label pronoun:
             $ poss = "su"
             $ refl = "sí misma"
             $ title = "reina"
+            $ title_article = "la"
+            $ title_indef = "una"
+            $ title_of = "de la"
+            $ title_to = "a la"
+            $ title_poss = "nuestra"
+            $ title_new = "nueva"
             $ gend = "niña"
 
         "Él":
@@ -180,6 +192,12 @@ label pronoun:
             $ poss = "su"
             $ refl = "sí mismo"
             $ title = "rey"
+            $ title_article = "el"
+            $ title_indef = "un"
+            $ title_of = "del"
+            $ title_to = "al"
+            $ title_poss = "nuestro"
+            $ title_new = "nuevo"
             $ gend = "niño"
 
         "Elle (neutro)":
@@ -188,6 +206,12 @@ label pronoun:
             $ poss = "su"
             $ refl = "sí misme"
             $ title = "gobernante"
+            $ title_article = "el"
+            $ title_indef = "un"
+            $ title_of = "del"
+            $ title_to = "al"
+            $ title_poss = "nuestro"
+            $ title_new = "nuevo"
             $ gend = "peque"
 
 default affection = 0

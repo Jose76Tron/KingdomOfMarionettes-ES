@@ -112,7 +112,7 @@ label rest:
     "La paga no es gran cosa, pero mejor que nada."
 
     u "¿Qué hago mientras vigilo...?"
-    u "Estoy agotado... pero no puedo dormirme."
+    u "Estoy sin fuerzas... pero no puedo dormirme."
 
     "Saco el móvil y empiezo a navegar por internet."
     "Sé más bien poco de este teatro y la curiosidad me puede, así que decido buscar información en internet."
@@ -198,8 +198,8 @@ label performance:
     "......"
     "¿Él... me está examinando?"
 
-    jespuppet "Realmente eres humano."
-    u "S-sí... soy humano..."
+    jespuppet "Realmente eres de carne y hueso."
+    u "S-sí... soy de carne y hueso..."
     
     "Respondo con voz nerviosa, mezclada con miedo."
 
@@ -266,7 +266,7 @@ label performance:
 
     show jes normal2 with dissolve
 
-    jes "Aunque para ser precisos, el bufón es simplemente mi papel. Permíteme presentarme adecuadamente, dulce humano. Mi nombre es Jestyn. Puedes llamarme Jestyn."
+    jes "Aunque para ser precisos, el bufón es simplemente mi papel. Permíteme presentarme adecuadamente, dulce criatura. Mi nombre es Jestyn. Puedes llamarme Jestyn."
     jes "Aunque me temo que algunos prefieren Jes, Jesy, Tyn-Tyn y muchas otras variaciones."
     jes "Ahora que te he ofrecido mi nombre, permíteme, sólo por esta vez, pedirte el tuyo a cambio."
 
@@ -331,7 +331,7 @@ label performance:
     mc "Oh... lo siento. Mi más sentido pésame."
 
     show jes talk2
-    jes "Está bien, querida. Así es simplemente la vida. la gente viene y se va. Es parte de un ciclo del que no puedes escapar. Creo que los humanos lo entienden mucho."
+    jes "Está bien, cariño. Así es simplemente la vida. la gente viene y se va. Es parte de un ciclo del que no puedes escapar. Creo que los humanos lo entienden mucho."
 
     "Luego aplaudió."
 
@@ -339,7 +339,7 @@ label performance:
 
     jes "Ha pasado mucho tiempo desde que falleció el rey. Este reino se ha vuelto terriblemente oscuro... lleno de silencio, sin dirección ni alegría."
     jes "Y debo admitir... que esto se ha vuelto bastante aburrido."
-    jes "Pero ahora que he conocido a un humano tan dulce antes que yo, ¿por qué no me permite participar en un pequeño juego, majestad?"
+    jes "Pero ahora que he conocido a alguien tan dulce antes que yo, ¿por qué no me permite participar en un pequeño juego, majestad?"
     mc "..... ¿Su majestad? ¿a mí?"
 
     show jes happy with dissolve
@@ -348,7 +348,7 @@ label performance:
 
     show jes happy2 with dissolve
     
-    jes "Sí. Juguemos un poco a actuar. Tú fingirás ser el [title] y yo... seré tu bufón."
+    jes "Sí. Juguemos un poco a actuar. Tú fingirás ser [title_article] [title] y yo... seré tu bufón."
 
     show jes talk2
 
@@ -368,7 +368,7 @@ label performance:
     
     jes "Ahora bien... ¿debemos permitir que comience la actuación?"
     mc "¡Espera, espera! ¡Nunca antes había actuado! Ni siquiera se como-"
-    jes "Oh no, querida... Simplemente vive, como si siempre hubieras sido el [title] de este reino."
+    jes "Oh no, cariño... Simplemente vive, como si siempre hubieras sido [title_article] [title] de este reino."
 
     hide jes_on_stage with dissolve
     show jes_on_stage2 with dissolve
@@ -380,7 +380,7 @@ label performance:
     scene bg_stagelight2
     camera at camera_shake
 
-    "Y en un instante me encontré ya en el escenario. Sentado en un trono de felpa, con una corona apoyada sobre mi cabeza."
+    "Y en un instante me encontré ya en el escenario. En un trono de felpa, con una corona apoyada sobre mi cabeza."
 
     camera at reset
     hide jes_on_stage2
@@ -419,7 +419,7 @@ label performance:
     show jes2 normal2 at center_to_right
     with move
 
-    jes "Por favor, entra querido invitado."
+    jes "Adelante, por favor."
     nara "{color=#E0AE4B}Un hombre que trabajaba como granjero entró, después de que Jestyn le concediera permiso para entrar.{/color}"
     
     "De repente, un títere vestido de granjero dio un paso adelante y se arrodilló ante mí."
@@ -430,7 +430,7 @@ label performance:
     farm "Debido a las malas cosechas, ya no tenemos los medios para reponer los cultivos que se marchitaron, ni tenemos los fondos para satisfacer nuestras necesidades diarias..." 
     farm "Por ello, te rogamos... que nos concedas tu guía."
 
-    "Después de haber sido arrastrado al papel de [title] sin previo aviso, la confusión se apoderó de mí."
+    "Después de que me arrastraran al papel de [title] sin previo aviso, la confusión se apoderó de mí."
     "Mis propios problemas estaban lejos de resolverse, ¡¿y ahora se esperaba que yo también encontrara una manera de salvar a los granjeros?!"
     
     mc "U-um..."
@@ -649,7 +649,7 @@ label after_acting:
     jes "¿Sabe por qué se honra al león como rey del bosque, Su Majestad?"
 
 
-    "Por un segundo, me siento confundido por su repentina pregunta sobre el león."
+    "Por un segundo, me desconcierta su repentina pregunta sobre el león."
 
 
     mc "Um... ¿porque son majestuosos?"
@@ -658,11 +658,11 @@ label after_acting:
     mc "Porque... ¿los conejos son demasiado amables? ¿Pequeño? ¿No es lo suficientemente aterrador?"
     jes "Gentil."
     show jes close nosmile with dissolve
-    jes "Demasiado vacilante... y, ah, trágicamente humano."
+    jes "Demasiado vacilante... y, ah, trágicamente mortal."
     jes "Y lo más importante... confiar en los demás con demasiada facilidad."
-    jes "Cualidades muy nobles... para un alma que sufre. Menos para un [title]."
+    jes "Cualidades muy nobles... para un alma que sufre. Menos para [title_indef] [title]."
     show jes close smug
-    jes "Pensaste que al ayudar a los demás, les agradarías. Que te sonrían, se paren a tu lado y te llamen amigo."
+    jes "Pensaste que al ayudar a los demás, les agradarías. Que te sonrían, se paren a tu lado y te acepten como uno más."
     jes "Y luego ¡BUM! ¡Qué agradable sorpresa! ¡Te han engañado! ¡Te han burlado! ¡Te han manipulado como una pequeña melodía! ¡Jajajajajaja!"
 
 
@@ -738,7 +738,7 @@ label advice:
     show jes close normal with dissolve
     jes "Entiende lo que quiero decir, ¿no es así, Su Majestad?"
    
-    "Sus palabras me dejan perdido en mis pensamientos."
+    "Sus palabras me hacen perder en mis pensamientos."
     "Ahora que lo pienso... realmente soy una persona que complace a la gente."
    
     mc "Lo entiendo... pero cambiar eso no es fácil."
@@ -774,7 +774,7 @@ label advice:
     hide coklat with dissolve
     hide jes talk2 with dissolve
     
-    "Jestyn luego me lo entregó, permitiéndome abrirlo yo mismo."
+    "Jestyn luego me lo entregó, permitiéndome abrirlo por mi cuenta."
     
     mc "¿Chocolate?"
     show jes normal2 with dissolve
@@ -966,7 +966,7 @@ label home:
     show jes normal2 with dissolve
     jes "Creo que su tiempo en este reino ha llegado a su fin."
     
-    "Estoy confundido por lo que quiere decir, pero cuando miro mi reloj, marca las 5:30 a.m."
+    "No entiendo lo que quiere decir, pero cuando miro mi reloj, marca las 5:30 a.m."
     
     mc "Oh... mi turno ha terminado."
 
@@ -975,7 +975,7 @@ label home:
 
     jes "Luego, hasta que nos volvamos a encontrar," 
     show jes flush with dissolve
-    jes "dulce humano..."
+    jes "dulce criatura..."
     hide jes flush with dissolve
     "Después de decir eso, Jestyn camina hacia el lado oscuro del escenario y desaparece."
     scene black with dissolve
@@ -988,7 +988,7 @@ label home:
     "....."
     "... Por supuesto que tengo que irme. Mi deuda no se pagará sola. Necesito el dinero. Buscar otro trabajo sería demasiado difícil para mí en este momento."
     "No sé qué me pasará después."
-    "Por ahora será mejor que duerma un poco. Estoy completamente agotado."
+    "Por ahora será mejor que duerma un poco. Estoy completamente sin fuerzas."
     "..."
     "...."
     "......"

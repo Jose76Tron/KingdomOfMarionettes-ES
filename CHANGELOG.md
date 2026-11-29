@@ -1,5 +1,16 @@
 # Historial — Parche ES Kingdom of Marionettes
 
+## v0.6
+- Género neutro para el jugador: narración en primera persona sin formas
+  masculinas/femeninas fijas; `hija mía` → `criatura mía`.
+- Sistema de títulos con concordancia: `[title_article]`, `[title_indef]`,
+  `[title_of]`, `[title_to]`, `[title_poss]` y `[title_new]` para que
+  reina/rey/gobernante funcionen con `el/la`, `un/una`, `del/de la`...
+- `snacks` → `algo de picar`; `al MC` → nombre del jugador.
+- Corregida la última línea en inglés (`Now...` → `Ahora...`).
+- Nombres verificados línea a línea; comillas y repos neutros.
+- `comprobar.py`, `check_caps.py` y `lint` de Ren'Py 8.3.4 en verde.
+
 ## v0.5
 - Botón **Español** en Ajustes > Idioma (el juego ya traía English/Chinese).
 - Arranque por defecto en español.

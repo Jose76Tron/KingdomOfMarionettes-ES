@@ -78,7 +78,7 @@ label kom_day2:
     "Pero, curiosamente, cuando lo revisé después de ducharme, estaba lleno de comida."
     "¿Olvidé que ya tenía compras?"
     "No. Recuerdo claramente que mi refrigerador estaba prácticamente vacío. Entonces... ¿de alguna manera olvidé que ayer había ido de compras al supermercado?"
-    "Ah, no lo sé. Estoy demasiado cansado para recordar."
+    "Ah, no lo sé. Tengo demasiado sueño para recordar."
 
     play music "seduction.mp3" fadein 2.0 volume 0.5
     scene bg_minimart with dissolve
@@ -290,7 +290,7 @@ label timetowork_day2:
     show jes backday2_2 with dissolve
     jes "Pfft... Esta es la primera vez que escucho de un gobernante que tan voluntariamente deja de lado su estatus real para hacer el trabajo de sus propios sirvientes."
     
-    "Había olvidado que Jestyn me veía como el [title] de este lugar."
+    "Había olvidado que Jestyn me veía como [title_article] [title] de este lugar."
     "Pero mi puesto como guardia de seguridad era mucho más importante en estos momentos."
     "Si no hiciera mi trabajo, no me pagarían."
     "O peor aún, me despedirían."
@@ -303,7 +303,7 @@ label timetowork_day2:
     show jes backday2_3 with dissolve
     jes "Pequeñas cosas mundanas como el empleo, los ingresos y la trágica necesidad de seguir con vida."
     jes "Al contrario, Su Majestad."
-    jes "¿Por qué un [title] debería desperdiciar tu preciosa energía fregando suelos cuando tienes sirvientas leales a tu disposición?"
+    jes "¿Por qué [title_indef] [title] debería desperdiciar tu preciosa energía fregando suelos cuando tienes sirvientas leales a tu disposición?"
     mc "¿Eh?"
     
     hide jes backday2_3 with dissolve
@@ -324,7 +324,7 @@ label timetowork_day2:
     "Me sobresalté cuando tres marionetas sirvientas aparecieron aparentemente de la nada."
     
     jes "¿Puedo presentarles a las estimadas hermanas doncellas? ¡Maidelyn, Maidy y Maidra!"
-    jes "Señorías, este es nuestro querido nuevo [title], [player_call]."
+    jes "Señorías, este es [player_call], quien acaba de convertirse en [title] de este reino."
     
     "Las tres doncellas inclinaron la cabeza con gracia después de la presentación."
     
@@ -334,9 +334,9 @@ label timetowork_day2:
     maidy "Jestyn nos habló un poco sobre ti, ¡y ahora finalmente puedo conocerte en persona!"
     show maidy nosmile with dissolve
     maidy "...Para ser honesta..."
-    maidy "Esperaba que fueras lindo."
+    maidy "Esperaba que fueras adorable."
     
-    "El cambio repentino en su tono me puso nervioso."
+    "El cambio repentino en su tono me puso de los nervios."
     
     mc "Um... perdón por decepcionarte..."
     
@@ -356,7 +356,7 @@ label timetowork_day2:
     show maidra nosmile with dissolve
     maidra "Tsk. Eres tan ruidosa. Cállate ya."
     show maidy pout with dissolve
-    maidy "¡Mmm! ¡¡No eres divertida!!"
+    maidy "¡Mmm! ¡No me diviertes nada!"
     show maidelyn annoy with dissolve
     maidelyn "Señoras, Eso es suficiente."
     maidelyn "[poss] Majestad está ante nosotras. Por favor, compórtense con un mínimo de dignidad."
@@ -384,7 +384,7 @@ label timetowork_day2:
     "Digamos que parecía que preferiría golpear a alguien que tener una conversación educada."
     "Definitivamente la marimacho del grupo."
     
-    maidelyn "Como puede ver, Su Majestad, ahora que es nuestro [title], eso nos convierte en sus sirvientas."
+    maidelyn "Como puede ver, Su Majestad, ahora que es [title_poss] [title], eso nos convierte en sus sirvientas."
     show maidy happy
     maidy "¡Sí!"
     show maidy normal
@@ -410,7 +410,7 @@ label timetowork_day2:
     show jes normal2 with dissolve
     jes "Eso es correcto, Su Majestad."
     show jes bow with dissolve
-    jes "Ahora bien, señoras, por favor ayuden a nuestro querido [title]."
+    jes "Ahora bien, señoras, por favor ayuden a [title_poss] [title]."
     
     scene bg_corridor with dissolve
     hide jes
@@ -925,7 +925,7 @@ label dinner_day2:
 
     show jes normal2_2
     jes "No es necesario, Su Majestad~ Eres tú quien tiene hambre. Eso es todo lo que importa."
-    mc "¿Y si te lo ordeno? Se me hace raro comer solo."
+    mc "¿Y si te lo ordeno? Se me hace raro comer sin compañía."
     
     show jes suprais2 with dissolve
     "Los ojos de Jestyn se abrieron con sorpresa antes de que un leve sonrojo se extendiera por sus mejillas."
@@ -985,7 +985,7 @@ label dinner_day2:
     "Esperé un rato, disfrutando tranquilamente de mi pan."
     "Pasaron los segundos. Luego minutos. Y después de varios minutos más, Jestyn todavía no había regresado."
     
-    mc "¿A dónde fue siquiera...? A este paso, realmente me voy a comer todo el pan yo solo."
+    mc "¿A dónde fue siquiera...? A este paso, realmente me voy a acabar todo el pan."
     
     "Como todavía tenía hambre, tomé otro trozo de pan y..."
 
@@ -999,7 +999,7 @@ label dinner_day2:
     
     mc "¡¿Eh?! ¡¿Dónde estoy?!"
     
-    "En un abrir y cerrar de ojos, me encontré en otro lugar, sentado en una silla frente a una mesa modestamente decorada."
+    "En un abrir y cerrar de ojos, me encontré en otro lugar, en una silla frente a una mesa modestamente decorada."
     "Una flor roja. Lo que parecía una rosa descansaba en el centro de la mesa, con una vela aromática colocada al lado."
     "Un mantel blanco adornado con elegantes diseños dorados cubría la mesa."
     "... Sólo hay una persona que haría algo como esto."
@@ -1016,7 +1016,7 @@ label dinner_day2:
 
     show jescg kisshand with dissolve
     "Pero entonces la mano tomó suavemente la mía. Y un segundo después, sentí unos labios suaves besar el dorso de mi mano."
-    "Estaría mintiendo si dijera que no estaba nervioso."
+    "Estaría mintiendo si dijera que no sentía nervios."
     "En la oscuridad, forcé la vista, tratando de distinguir quién estaba besando mi mano."
     "Y finalmente... vi a alguien."
 
@@ -1427,7 +1427,7 @@ label punishment_day2:
                                             show jescg slap6
                                             hide glitch jesslap 
                                             "¿Qué... qué acaba de pasar?"
-                                            "Por un breve momento... me sentí extrañamente ligero."
+                                            "Por un breve momento... sentí una extraña ligereza."
                                             "Cuando escuché a alguien llorar, me di cuenta de que era Jestyn."
 
                                             jes ".... sollozo.... sollozo...."
@@ -1638,7 +1638,7 @@ label punishment_day2:
                                             show jescg spank7 
                                             hide glitch2 jesspank
                                             "¿Qué... qué acaba de pasar?"
-                                            "Por un breve momento... me sentí extrañamente ligero."
+                                            "Por un breve momento... sentí una extraña ligereza."
                                             "Cuando escuché a alguien llorar, me di cuenta de que era Jestyn."
 
                                             jes ".... sollozo.... sollozo...."
@@ -1965,13 +1965,13 @@ label punishment_day2:
     show jes dinner love with dissolve
     jes "...Sí..."
     mc "......"
-    mc "Lo siento, Jestyn... Creo que fui demasiado duro antes. Realmente no estaba pensando."
+    mc "Lo siento, Jestyn... Creo que me pasé un poco antes. Realmente no estaba pensando."
     
     "Jestyn simplemente se rió."
     
     show jes dinner smirk with dissolve
     jes "¿Por qué se disculpa, Su Majestad? Lo que hiciste no fue nada comparado con lo que ha soportado este pobre bufón."
-    jes "Todavía es como un pequeño novato dando sus primeros pasos, Su Majestad. Jeje... ¿Seguramente no pensaste que te volverías tan hábil de la noche a la mañana~?"
+    jes "Todavía es como alguien que está dando sus primeros pasos, Su Majestad. Jeje... ¿Seguramente no pensaste que te volverías tan hábil de la noche a la mañana~?"
     mc "...Estoy tratando de ser amable aquí y tú me lo pagas con insultos. Impresionante."
 
     show jes dinner giggle2 with dissolve
@@ -2126,7 +2126,7 @@ label let_it_slide:
     jes "Compré el doble, por si Su Majestad quería repetir. Y parece que mis instintos no me fallaron, ¿eh?"
     jes "Además, parecías hambriento."
     
-    "Inmediatamente me siento avergonzado."
+    "Inmediatamente me da vergüenza."
     "¿Era realmente tan obvio?"
     "Bueno... como fideos instantáneos con bastante frecuencia..."
     
@@ -2144,7 +2144,7 @@ label let_it_slide:
     "Jestyn suspiró suavemente ante mi respuesta."
     
     jes "Pero está bien, Su Majestad. Estoy aquí ahora, ¿no?"
-    jes "Lo que significa que ya no estás solo."
+    jes "Lo que significa que ya no estás sin compañía."
     jes "Y también significa que hay alguien aquí que se preocupará sinceramente por ti... y te mantendrá a salvo."
     
     "La voz de Jestyn no era como siempre. Suena más profundo, más suave."
@@ -2546,7 +2546,7 @@ label jestynotfollow_day2:
     mc "Creo que necesito un poco de aire fresco para aclarar mi cabeza."
     mc "Así que voy a dar un paseo un rato."
     jes "En ese caso, permítame-"
-    mc "Solo."
+    mc "Sin compañía."
     
     play music "abandoned.mp3" volume 3.0 fadein 3.0
     show jes unimpress with dissolve
@@ -2555,13 +2555,13 @@ label jestynotfollow_day2:
     
     jes "Su Majestad, respeto sus deseos..."
     show jes nosmile with dissolve
-    jes "Pero vagar solo por el reino no es exactamente..."
+    jes "Pero vagar sin compañía por el reino no es exactamente..."
     
     "Hizo una pausa, eligiendo sus palabras con cuidado."
     show jes nosmile2 with dissolve
     jes "Como tu bufón y tu mano derecha, es mi deber acompañarte dondequiera que vayas."
     show jes annoy with dissolve
-    jes "¿Seguramente no eres tan ingenuo como para pensar que te dejaría vagar solo? Jaja..."
+    jes "¿Seguramente no eres tan ingenuo como para pensar que te dejaría vagar sin compañía? Jaja..."
     
     "Trató de ocultar su inquietud detrás de una broma y un comentario burlón."
     
@@ -3003,7 +3003,7 @@ label the_truth_route_2:
     "Esto no es bueno."
     
     but "Y luego..."
-    but "...tuvo la audacia de coronar a un humano como nuestro gobernante..."
+    but "...tuvo la audacia de coronar a alguien como nuestro gobernante..."
     but "Como si pudiera simplemente reemplazar al Rey Crownus..."
     
     "Después de murmurar para sí mismo por un rato, Butley levantó lentamente la cabeza y me miró."
@@ -3015,7 +3015,7 @@ label the_truth_route_2:
     "Inmediatamente luché por liberarme de su agarre."
     show but happy with dissolve
     but "Pero eso está bien..."
-    but "Eres humano."
+    but "Eres de carne y hueso."
     but "Eso significa que todavía puedes sernos útil."
     but "El rey Crownus descubrió una manera para que nosotros, los títeres, tengamos una vida mejor..."
     but "Todo lo que tengo que hacer..."
@@ -3033,14 +3033,14 @@ label the_truth_route_2:
 
     scene black with dissolve
     hide but happy
-    who "¡Butley! ¡Así que finalmente atrapaste a ese humano! ¡Jajaja!"
+    who "¡Butley! ¡Así que finalmente atrapaste a esa persona! ¡Jajaja!"
     who "¡No puedo creer que tu plan realmente haya funcionado!"
     but "Sí..."
     
     "Débilmente, pude escuchar otras voces hablando con Butley."
     "¿Eran esos... otros títeres?"
     
-    pup1 "Hola, Butley, ¡comparte algunos con nosotros! ¡Yo también necesito a ese humano!"
+    pup1 "Hola, Butley, ¡comparte algunos con nosotros! ¡Yo también necesito a esa persona!"
     pup2 "¿Por qué tardas tanto? ¡Apresúrate!"
     but "........."
     but "Yo... yo..."
@@ -3102,7 +3102,7 @@ label jestyn_route_day2:
     hide jes creep with dissolve
     "Sin decir una palabra más, Butley salió corriendo del escenario, seguido por los otros títeres."
     hide screen dark_effect with dissolve
-    "Me quedé congelada en el lugar, tratando de procesar todo lo que acababa de suceder."
+    "Me quedé de piedra, tratando de procesar todo lo que acababa de suceder."
     "Salí de mis pensamientos cuando Jestyn de repente me abrazó con fuerza."
     "No sabía qué hacer, pero mis brazos instintivamente lo rodearon."
     "... ¿Está temblando?"
@@ -3147,7 +3147,7 @@ label jestyn_route_day2:
     show jes suprais
     jes "¡Su Majestad!"
     camera at reset
-    mc "Yo... me siento tan mareado... y débil..."
+    mc "Yo... me siento tan mal... y sin fuerzas..."
     show jes conflic with dissolve
     jes "...Por supuesto. Son las secuelas de lo que pasó antes..."
             
@@ -3592,7 +3592,7 @@ label prieston_route_day2:
     
     "Exhalé lentamente."
 
-    jes "Bueno [gend]."
+    jes "Bueno, [gend]."
     jes "Ahora... Permíteme guiarte a mi habitación."
     
     "Manteniendo una mano sobre mis ojos, Jestyn me llevó suavemente hacia su habitación."
@@ -3661,9 +3661,9 @@ label prieston_route_day2:
     "Su largo cabello negro estaba bien cuidado y un único cuerno sobresalía del lado izquierdo de su cabeza."
     "Cada uno de sus movimientos era sereno y deliberado."
     "Sólo por la forma en que se comportaba, me di cuenta de que era alguien que siempre mantenía una imagen impecable frente a los demás."
-    "Y de alguna manera, me puso nervioso."
+    "Y de alguna manera, me puso de los nervios."
     
-    who "A juzgar solo por mi apariencia, imagino que ya habrás adivinado el papel que desempeño dentro de este reino. Aun así, antes de continuar, permíteme presentarme, hija mía."
+    who "A juzgar solo por mi apariencia, imagino que ya habrás adivinado el papel que desempeño dentro de este reino. Aun así, antes de continuar, permíteme presentarme, criatura mía."
     show pri talk 
     pri "Puedes llamarme Prieston. Soy la marioneta sacerdote del reino."
     show pri normal
@@ -3676,12 +3676,12 @@ label prieston_route_day2:
     
     pri "Interesante..."
     mc "?"
-    pri "Un humano tan pequeño... frágil. Y, sin embargo, a pesar de todas esas debilidades... Jestyn todavía te eligió."
+    pri "Una persona tan pequeña... frágil. Y, sin embargo, a pesar de todas esas debilidades... Jestyn todavía te eligió."
     pri "Intrigante... Realmente intrigante... Oh, cómo me pregunto por qué es así."
     show pri creep2 with dissolve
     pri "Esto se ha vuelto mucho más fascinante de lo que había anticipado."
     show pri normal with dissolve
-    pri "Te he estado observando. Desde el momento en que entraste por primera vez en este reino. Hasta el momento en que Jestyn te coronó como nuestro nuevo gobernante."
+    pri "Te he estado observando. Desde el momento en que entraste por primera vez en este reino. Hasta el momento en que Jestyn te coronó como gobernante de este reino."
     pri "Y como dije antes, eres como un conejito curioso, con muchas ganas de descubrir todo lo que te rodea."
     show pri nosmile2
     pri "Desafortunadamente... Jestyn no tiene intención de permitirte descubrir lo que realmente sucedió aquí."
@@ -3755,14 +3755,14 @@ label prieston_ask:
             
             show pri table amused with dissolve
             pri "¿No tengo derecho a ayudar a alguien aquí?"
-            pri "Hija mía... Debo admitir que no esperaba una pregunta como esa después de haber renunciado tan voluntariamente a mi tiempo para ayudarte."
+            pri "Criatura mía... Debo admitir que no esperaba una pregunta como esa después de haber renunciado tan voluntariamente a mi tiempo para ayudarte."
             
             "Maldita sea... Ahora me siento culpable por preguntar algo tan sin rodeos..."
             
             mc "...lo siento. Y... gracias por ayudarme antes."
             show pri table normal with dissolve
-            pri "Jaja... Hija mía, solo te estaba tomando el pelo un poco. Por supuesto que mereces saber por qué."
-            pri "Además... ahora eres el [title] de este reino."
+            pri "Jaja... Criatura mía, solo te estaba tomando el pelo un poco. Por supuesto que mereces saber por qué."
+            pri "Además... ahora eres [title_article] [title] de este reino."
             pri "Ahora bien, volvamos a tu pregunta. ¿Me preguntaste por qué te ayudé?"
             pri "No hubo ninguna razón en particular."
             pri "Simplemente te vi... a solas en ese escenario, entre una multitud de marionetas hambrientas."
@@ -3772,7 +3772,7 @@ label prieston_ask:
             "Prieston colocó una mano sobre su pecho, un gesto tranquilo que hablaba de su sinceridad."
             "La sonrisa de su rostro se desvaneció y fue reemplazada por una expresión solemne."
             
-            pri "Simplemente no pude, hija mía."
+            pri "Simplemente no pude, criatura mía."
             $ voice_duck_start()
             voice "PRIESTON04_DAY2.ogg"
             pri "No podría soportar ver a alguien tan vulnerable... y tan puro como tú... quedar en tal peligro."
@@ -3785,7 +3785,7 @@ label prieston_ask:
             show pri table normal with dissolve
             "Su suave sonrisa regresó como si nunca se hubiera ido."
             
-            pri "¿Eso responde a tu pregunta, hija mía?"
+            pri "¿Eso responde a tu pregunta, criatura mía?"
 
             menu:
                 "Sí":
@@ -3795,7 +3795,7 @@ label prieston_ask:
                     mc "Sí... eso responde a mi pregunta."
                     mc "Lo siento si soné como si no confiara en ti."
                     show pri table amused with dissolve
-                    pri "Está muy bien, hija mía. Entiendo por qué eres tan cauteloso. Nos acabamos de conocer. Es natural."
+                    pri "Está muy bien, criatura mía. Entiendo por qué actúas con tanta cautela. Nos acabamos de conocer. Es natural."
                     pri "Uno no debería confiar en alguien que acaba de conocer. Aun así, te puedo asegurar... que no te haré daño."
                     pri "Tenemos mucho tiempo para conocernos unos a otros."
 
@@ -3809,7 +3809,7 @@ label prieston_ask:
                     show pri table gentle with dissolve
                     "Prieston notó la duda escrita en mi rostro. Su expresión se suavizó casi de inmediato."
                     
-                    pri "Está bien, hija mía. Entiendo si aún no confías en mí. Después de todo, nos acabamos de conocer."
+                    pri "Está bien, criatura mía. Entiendo si aún no confías en mí. Después de todo, nos acabamos de conocer."
                     pri "Uno no debería confiar en alguien que acaba de conocer. Aun así, te puedo asegurar... que no te haré daño."
                     pri "Tenemos mucho tiempo para conocernos unos a otros."
 
@@ -3818,7 +3818,7 @@ label prieston_ask:
         "¿Qué opinas sobre Crownus?":
             mc "¿Qué opinas de Crownus?"
             show pri table amused with dissolve
-            pri "Pareces bastante interesado en Crownus, hija mía."
+            pri "Pareces sentir bastante interés por Crownus, criatura mía."
             mc "Lo soy... y no es solo eso..."
             mc "Lo que pasó antes me hizo darme cuenta de que algunos de los títeres de este teatro todavía son ferozmente leales a Crownus."
             mc "Tan leales, de hecho... que estaban dispuestos a matarme."
@@ -3853,7 +3853,7 @@ label prieston_ask:
             
             mc "¿Eso significa... que eres uno de los títeres leales a Crownus?"
             show pri table gentle with dissolve
-            pri "Entonces permíteme devolverte esa pregunta, hija mía."
+            pri "Entonces permíteme devolverte esa pregunta, criatura mía."
             pri "¿Qué piensas TÚ?"
 
             menu:
@@ -3887,11 +3887,11 @@ label prieston_ask:
 
             mc "Lo siento... no sé si me estoy explicando muy bien."
             show pri table gentle with dissolve
-            pri "No hay necesidad de disculparte, hija mía. Entiendo exactamente lo que quieres decir."
+            pri "No hay necesidad de disculparte, criatura mía. Entiendo exactamente lo que quieres decir."
             pri "Y debo decir... agradezco tanto tu respuesta como tu observación."
             mc "Entonces... ¿tenía razón?"
             show pri table normal with dissolve
-            pri "La respuesta, hija mía... es paciencia."
+            pri "La respuesta, criatura mía... es paciencia."
                     
             "No pude evitar hacer pucheros."
                     
@@ -3984,7 +3984,7 @@ label prieston_ask:
             show pri table gentle2 with dissolve
             pri "Y eso es precisamente lo que hace a ese hombre tan fascinante."
             show pri table normal with dissolve
-            pri "Eso es todo lo que pienso sobre Jestyn. Espero que eso alimente tu curiosidad, hija mía."
+            pri "Eso es todo lo que pienso sobre Jestyn. Espero que eso alimente tu curiosidad, criatura mía."
 
             "No. Eso sólo añade más a mi curiosidad."
             "Pero incluso si vuelvo a preguntar, no creo que me dé una respuesta concreta."
@@ -4000,7 +4000,7 @@ label prieston_ask:
             
             pri "Vaya, vaya..."
             pri "¿Quieres saber más sobre mí?"
-            pri "No tenía idea de que era tan misterioso a tus ojos, hija mía."
+            pri "No tenía idea de que era tan misterioso a tus ojos, criatura mía."
             show pri table amused2 with dissolve
             pri "Nosotros dos, sentados aquí en la misma mesa... solos... disfrutando tranquilamente de la compañía del otro... Alguien podría tener una idea equivocada, ¿no crees?."
             show pri table normal2 with dissolve
@@ -4010,7 +4010,7 @@ label prieston_ask:
             "Nunca esperé que un títere, y mucho menos uno con el papel de sacerdote, coqueteara tan descaradamente."
             "... ¿O simplemente estaba leyendo demasiado sobre ello?"
 
-            pri "Ahora bien... ¿qué es lo que te gustaría saber de mí, hija mía?"
+            pri "Ahora bien... ¿qué es lo que te gustaría saber de mí, criatura mía?"
             mc "Sólo... cosas simples."
             mc "Los otros títeres me dijeron que rara vez sales de tu habitación, así que me preguntaba por qué."
             mc "¿Eres introvertido?"
@@ -4020,7 +4020,7 @@ label prieston_ask:
             
             pri "¿Mmm? ¿Un introvertido?"
             show pri table nosmile2 with dissolve
-            pri "No estoy seguro de entender lo que eso significa, hija mía."
+            pri "No estoy seguro de entender lo que eso significa, criatura mía."
             pri "Pero la razón por la que rara vez salgo de mi habitación es bastante simple. Simplemente no tengo muchas razones para salir."
             pri "Prefiero disfrutar de una taza de té en la comodidad de mi habitación."
             pri "Aunque no siempre estoy aquí. De vez en cuando salgo a charlar con los otros títeres. Pero aun así, todavía no salgo tan a menudo."
@@ -4030,7 +4030,7 @@ label prieston_ask:
             pri "Entonces... se podría decir que no soy especialmente cercano a los demás."
             
             "Entonces sería difícil aprender mucho sobre él de los otros títeres si ni siquiera ellos apenas lo conocían."
-            "Me gustara o no, tendría que descubrir las respuestas yo mismo."
+            "Me gustara o no, tendría que descubrir las respuestas por mi cuenta."
             "Aún así, no quería que pareciera que lo estaba interrogando."
             "Así que hice lo mejor que pude para mantener la conversación informal."
             
@@ -4048,7 +4048,7 @@ label prieston_ask:
             "Con la mente en otra parte, de repente me di cuenta de que Prieston no había apartado la mirada de mí ni una sola vez."
             
             show pri table normal with dissolve
-            pri "Ya sabes, hija mía..."
+            pri "Ya sabes, criatura mía..."
             pri "No hay mucho que hacer en mi habitación."
             pri "Pero ahora que estás aquí..."
             show pri table amused2 with dissolve
@@ -4061,7 +4061,7 @@ label prieston_ask:
             pause 0.7
             show pricg poke2 with dissolve
             pri "Lo que quiero decir es... deberíamos hablar más a menudo, Su Majestad."
-            pri "Ahora eres el [title] de este reino. Y como [title], es natural que sepas cómo les va a tus súbditos, ¿no te parece?"
+            pri "Ahora eres [title_article] [title] de este reino. Y como [title], es natural que sepas cómo les va a tus súbditos, ¿no te parece?"
             show pricg poke3 with dissolve
             pri "Yo no soy una excepción."
             show pricg poke4 with dissolve
@@ -4087,7 +4087,7 @@ label prieston_ask:
 label prieston_convo2:
     "De repente… mis párpados comenzaron a sentirse pesados."
     
-    pri "Ah... parece que te está entrando sueño, hija mía."
+    pri "Ah... parece que te está entrando sueño, criatura mía."
     pri "Eso es natural después de todo lo que has pasado. Necesitas recuperar tus fuerzas."
     
     hide pri table with dissolve
@@ -4101,7 +4101,7 @@ label prieston_convo2:
     camera at reset
     "El colchón era suave y cómodo. Sentí que podía quedarme dormido en cualquier momento."
     show pri normal with dissolve
-    pri "Hmm... ¿Qué tal si te cuento un cuento de hadas, hija mía?" 
+    pri "Hmm... ¿Qué tal si te cuento un cuento de hadas, criatura mía?" 
     
     "....."
     
@@ -4116,7 +4116,7 @@ label prieston_convo2:
     "Pero creo que tenía demasiado sueño para sentir algo de eso. Esta vez, mi cansancio y mi somnolencia realmente habían ganado."
     
     show anim pri cg bed
-    pri "¿Te gustan los animales, hija mía?"
+    pri "¿Te gustan los animales, criatura mía?"
     mc "Eso creo..."
     pri "Entonces quizás disfrutes de este cuento de hadas."
     hide anim pri cg bed with dissolve
@@ -4130,7 +4130,7 @@ label prieston_convo2:
     "No pude evitar preguntarme cómo había sido el Kingdom of Marionettes cuando todavía estaba lleno de vida."
     
     show pricg bed smile5 with dissolve
-    pri "Cierra los ojos, hija mía. Empezaré la historia."
+    pri "Cierra los ojos, criatura mía. Empezaré la historia."
     
     stop music fadeout 3.0
     show merem
@@ -4140,7 +4140,7 @@ label prieston_convo2:
     pri "¿Te sientes cómodo?"
     mc "Mmm..."
     voice "PRIESTON06_DAY2.ogg"
-    pri "Ahora... quiero que imagines algo para mí. ¿Puedes hacer eso, hija mía?"
+    pri "Ahora... quiero que imagines algo para mí. ¿Puedes hacer eso, criatura mía?"
     mc "Sí...."
     pri "Bueno..."
     pri "Ahora imagina un bosque."
@@ -4162,7 +4162,7 @@ label prieston_convo2:
     show squirel_fairytale with dissolve
     pri "¿O... elefantes, ardillas y otros animales?"
     pri "Tantas pequeñas criaturas, cada una viviendo su propia vida tranquila."
-    pri "¿Puedes imaginártelos, hija mía?"
+    pri "¿Puedes imaginártelos, criatura mía?"
     mc "Yo puedo."
     pri "Maravilloso."
     pri "Ahora... dirijamos nuestra atención a dos criaturas en particular. Primero... un león."
@@ -4185,7 +4185,7 @@ label prieston_convo2:
     hide elep_fairytale with dissolve
     hide squirel_fairytale with dissolve
     show lionking_fairytale with dissolve
-    pri "Ahora, hija mía... quiero que imagines algo asombroso. Ese león... lleva una corona."
+    pri "Ahora, criatura mía... quiero que imagines algo asombroso. Ese león... lleva una corona."
     mc "Jeje... eso es genial."
     pri "¿No es así?"
     hide lionking_fairytale with dissolve
@@ -4270,15 +4270,15 @@ label prieston_convo2:
     stop music fadeout 3.0
     "........"
     
-    pri "...Parece que el sueño te ha vencido, [gend] mío. Me alegro de que esta historia haya podido adormecerte."
+    pri "...Parece que el sueño te ha vencido, criatura mía. Me alegro de que esta historia haya podido adormecerte."
 
     "Dejó escapar una suave risita."
     
     pri "Hmm~... Me pregunto cuál será tu respuesta..."
     pri "¿Quién estaba realmente equivocado... y quién tenía razón?"
     pri "El León... o el Conejo..."
-    pri "Hija mía... como puedes ver, al final... cada uno tiene sus propios deseos."
-    pri "Pero ahora... eres nuestro [title]."
+    pri "Criatura mía... como puedes ver, al final... cada uno tiene sus propios deseos."
+    pri "Pero ahora... eres [title_poss] [title]."
     pri "El futuro de todos nosotros está en tus manos." 
     pri "Una cosita tan poderosa... Todo ese poder está en tus pequeñas manos."
     pri "La elección es tuya. Y te guiaré siempre que me necesites."
@@ -4377,7 +4377,7 @@ label prieston_convo2:
     jes "Yo......"
     jes "......."
     show jescg anxiety3 with dissolve
-    jes "Estaba planeando contarte todo... después de que te convirtieras en nuestro [title]... pero..."
+    jes "Estaba planeando contarte todo... después de que te convirtieras en [title_poss] [title]... pero..."
     jes "...Cuanto más tiempo paso contigo... más temo por tu seguridad."
     jes "¿Qué pasaría si desaparecieras simplemente porque aprendiste demasiado...? ¿Qué te pasaría si siguieras profundizando más?"
     show jescg anxiety4 with dissolve

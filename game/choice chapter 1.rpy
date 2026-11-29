@@ -22,7 +22,7 @@ label q_clean:
     "Mucho mejor."
     "El trastero en sí está bastante sucio. Lo limpiaré en otra ocasión."
     play sound "squeeky.mp3" volume 2.0
-    "Estoy tan concentrado en reunir los suministros que me estremezco cuando mi pie pisa algo."
+    "Me concentro tanto en reunir los suministros que me estremezco cuando mi pie pisa algo."
 
     show cg_bola with dissolve
 
@@ -325,7 +325,7 @@ label run:
     show hand_cover
     stop music 
     scene black
-    "Estaba a punto de sentirme aliviado cuando de repente, una mano cubrió mis ojos."
+    "Estaba a punto de soltar un suspiro de alivio cuando, de repente, una mano me cubrió los ojos."
     "Todo mi cuerpo se congeló cuando sentí que alguien estaba detrás de mí."
     "¡¿Desde cuando?!"
     "No me atrevía a gritar ni a luchar. Tenía demasiado miedo."
@@ -518,7 +518,7 @@ label stage:
 
     u "¡¡AAARGH!!"
 
-    "Aún sin estar preparado y luchando por procesar lo que estaba sucediendo, dejé escapar el grito más fuerte que jamás haya hecho cuando, sin previo aviso, la figura ya estaba parada justo frente a mí."
+    "Aún sin asimilarlo y luchando por procesar lo que estaba sucediendo, dejé escapar el grito más fuerte que jamás haya hecho cuando, sin previo aviso, la figura ya estaba parada justo frente a mí."
     play music "abandoned.mp3" volume 3.0
 
     show jes close creep2 with dissolve
@@ -599,7 +599,7 @@ label money:
     show jes happy2 with dissolve
 
     jes "Ah, perdóname."
-    jes "Se me olvidaba que eres muy generoso."
+    jes "Se me olvidaba que tienes muy buen corazón."
 
     show jes normal with dissolve
     
@@ -608,7 +608,7 @@ label money:
     jes "El reino debe ser bastante pequeño... si la generosidad por sí sola es suficiente para sostenerlo."
     
     "Él tiene razón..."
-    "Ser un [title] es realmente difícil..."
+    "Ser [title_indef] [title] es realmente difícil..."
     "Quiero decir, sólo soy un guardia de seguridad, desesperado por dinero sólo para sobrevivir."
     "Y ahora, de repente, unos títeres vivientes me arrastran a desempeñar el papel de [title]."
     "Realmente no soy tan apto para ser un líder."
@@ -683,9 +683,9 @@ label channels:
     show jes normal with dissolve
 
     "Ah... tiene razón..."
-    "Ser un [title] es realmente difícil..."
+    "Ser [title_indef] [title] es realmente difícil..."
     "Quiero decir, sólo soy un guardia de seguridad, desesperado por dinero sólo para sobrevivir."
-    "Y ahora, de repente, me veo arrastrada a desempeñar el papel de reina por marionetas vivientes."
+    "Y ahora, de repente, unos títeres vivientes me arrastran a desempeñar el papel de [title]."
     "Realmente no soy tan apto para ser un líder."
 
     jump problem2
@@ -756,9 +756,9 @@ label seeds:
     jes "Parece que es posible que necesites hacer un poco más que eso." 
 
     "Ah... tiene razón..."
-    "Ser un [title] es realmente difícil..."
+    "Ser [title_indef] [title] es realmente difícil..."
     "Quiero decir, sólo soy un guardia de seguridad, desesperado por dinero sólo para sobrevivir."
-    "Y ahora, de repente, me veo arrastrada a desempeñar el papel de reina por marionetas vivientes."
+    "Y ahora, de repente, unos títeres vivientes me arrastran a desempeñar el papel de [title]."
     "Realmente no soy tan apto para ser un líder."
 
     jump problem2
@@ -769,7 +769,7 @@ label time:
     "Dios mío..."
     
     mc "Lo siento... yo... necesito más tiempo para pensar."
-    nara "{color=#E0AE4B}Al escuchar las palabras del [title], el granjero trató de comprender que tales decisiones no se podían tomar apresuradamente. Aun así, su corazón seguía inquieto{/color}"
+    nara "{color=#E0AE4B}Al escuchar las palabras [title_of] [title], el granjero trató de comprender que tales decisiones no se podían tomar apresuradamente. Aun así, su corazón seguía inquieto{/color}"
 
     "Muy bien, esa voz del narrador, que venía de quién sabe dónde, estaba empezando a inquietarme."
 
@@ -786,8 +786,8 @@ label time:
     
     "Después de eso, el títere granjero abandonó el escenario."
 
-    nara "{color=#E0AE4B}Desde la esquina de la habitación, el bufón observaba al [title] con una mirada penetrante, su habitual sonrisa aún fija en su rostro.{/color}"
-    nara "{color=#E0AE4B}Parecía que el bufón quería ofrecer unas palabras al [title].{/color}"
+    nara "{color=#E0AE4B}Desde la esquina de la habitación, el bufón observaba [title_to] [title] con una mirada penetrante, su habitual sonrisa aún fija en su rostro.{/color}"
+    nara "{color=#E0AE4B}Parecía que el bufón quería ofrecer unas palabras [title_to] [title].{/color}"
 
     "Podía sentir la mirada de Jestyn fija en mí."
 
@@ -809,9 +809,9 @@ label time:
     jes "La estación seca no se caracteriza por su paciencia. Tampoco la gente hambrienta"
 
     "Ah... tiene razón..."
-    "Ser un [title] es realmente difícil..."
+    "Ser [title_indef] [title] es realmente difícil..."
     "Quiero decir, sólo soy un guardia de seguridad, desesperado por dinero sólo para sobrevivir."
-    "Y ahora, de repente, me veo arrastrada a desempeñar el papel de reina por marionetas vivientes."
+    "Y ahora, de repente, unos títeres vivientes me arrastran a desempeñar el papel de [title]."
     "Realmente no soy tan apto para ser un líder."
 
     jump problem2
@@ -819,7 +819,7 @@ label time:
 label yourselves:
     "...."
     "Esto es estúpido."
-    "No soy un [title]. Sólo soy un guardia de seguridad."
+    "No soy [title_indef] [title]. Sólo soy un guardia de seguridad."
     "Quiero ir a casa."
     
     mc "Creo que puedes resolver tu problema por tu cuenta."
@@ -990,7 +990,7 @@ label snakebunny:
     
     "Jestyn se quedó en silencio por un momento, antes de que su sonrisa regresara lentamente."
     show jes bow with dissolve
-    jes "Ése es el secreto de un bufón, querida. Nunca podría decírtelo ~"
+    jes "Ése es el secreto de un bufón, cariño. Nunca podría decírtelo ~"
 
     "Jestyn dijo en broma."
     
@@ -1038,7 +1038,7 @@ label bunnysnake:
     
     "Jestyn se quedó en silencio por un momento, antes de que su sonrisa regresara lentamente."
     show jes bow with dissolve
-    jes "Ése es el secreto de un bufón, querida. Nunca podría decírtelo ~"
+    jes "Ése es el secreto de un bufón, cariño. Nunca podría decírtelo ~"
 
     "Jestyn dijo en broma."
     
@@ -1126,7 +1126,7 @@ label collar:
     hide jes talk2 with dissolve
     
     "Luego se quita la corbata y se afloja el cuello de la camisa."
-    "Confundido, sólo puedo permanecer sentado, sin poder moverme."
+    "Me quedo sin entender nada, sin poder moverme."
     show cg_collar with dissolve
     "Sin embargo, en el momento en que se pone el collar alrededor del cuello, empiezo a comprender lo que pretende."
     "Una vez que está abrochada, coloca suavemente la correa en mi mano."
@@ -1192,7 +1192,7 @@ label sit:
     show jes crawl talk 
     jes "Supuse que no tenía experiencia, Su Majestad..."
     show jes crawl smug 
-    jes "Sin embargo, por lo que estoy presenciando ahora, te pareces a alguien que está mucho más... acostumbrado a esas cosas."
+    jes "Sin embargo, por lo que estoy presenciando ahora, te pareces a alguien con mucha más... experiencia en esas cosas."
     show jes crawl mad with dissolve
     jes "Con otros..."
     
